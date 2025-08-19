@@ -1,4 +1,4 @@
-# Files CRUD – Spring Boot (Assignment-Ready)
+# Files CRUD – Spring Boot
 
 A clean Spring Boot REST API that performs **CRUD on the local file system**.
 
